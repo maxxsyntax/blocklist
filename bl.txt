@@ -1,0 +1,22 @@
+! [supercell.com]^
+||boombeach.inbox.supercell.com^
+||cdn.id.supercell.com^
+||cdn.id.supercell.com.lan^
+||clashofclans-api.inbox.supercell.com^
+||clashofclans.inbox.supercell.com^
+||clashofclans.scescdn.com^
+||clashroyale.inbox.supercell.com^
+||collector.snowplow.supercell.com^
+||event-assets.clashofclans.com^
+||event-assets.clashroyale.com^
+||game-assets.clashofclans.com^
+||game-assets.clashroyaleapp.com^
+||game.clashroyaleapp.com^
+||gamea.clashofclans.com^
+||id.supercell.com^
+||id.supercell.com.lan^
+||ingame-webviews.supercell.com^
+||inventory.mtech.supercell.com^
+||security.id.supercell.com^
+||security.id.supercell.com.lan^
+||1game.clashroyaleapp.com^
